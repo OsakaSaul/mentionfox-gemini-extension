@@ -1,0 +1,11 @@
+{
+  "name": "mentionfox",
+  "version": "0.1.0",
+  "description": "Quick reads on people and companies, contact details, brand mentions and buyers to call, from MentionFox. Signs in with your MentionFox account.",
+  "mcpServers": {
+    "mentionfox": {
+      "httpUrl": "https://mentionfox.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

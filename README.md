@@ -34,3 +34,7 @@ Tested: the MentionFox MCP server at this address answers `initialize`, `tools/l
 ## Source and contact
 
 https://github.com/OsakaSaul/mentionfox-gemini-extension . Questions: https://mentionfox.com/help?ref=gemini-cli
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
